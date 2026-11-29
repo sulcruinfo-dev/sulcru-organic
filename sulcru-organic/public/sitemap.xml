@@ -1,11 +1,69 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://sulcruorganic.co.za/</loc>
-    <lastmod>2026-06-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://www.sulcruorganic.co.za/</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/about</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/solutions</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/solutions/agriculture</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/solutions/agriculture/nurseries</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/solutions/agriculture/seedling-production</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/solutions/agriculture/commercial-farming</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/solutions/landscape-turf</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/solutions/landscape-turf/landscaping-gardens</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/solutions/landscape-turf/golf-courses</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/solutions/landscape-turf/sports-fields</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/solutions/landscape-turf/estates-residential</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/solutions/environmental-restoration</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/solutions/environmental-restoration/mining-rehabilitation</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/solutions/environmental-restoration/soil-restoration</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/solutions/environmental-restoration/vegetation-establishment</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/products</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/products/soil-improver</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/ingredients</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/benefits</loc>
+  </url>
+  <url>
+    <loc>https://www.sulcruorganic.co.za/contact</loc>
   </url>
 
 </urlset>

@@ -14,7 +14,7 @@ export default function Hero({ navigateTo }) {
       {/* Hero content */}
       <div className="relative z-10 flex min-h-[75vh] items-center px-6 py-20 lg:px-20 lg:py-24">
 
-        <div className="max-w-2xl">
+        <div className='max-w-2xl lg:-translate-y-8'>
 
           <p className="mb-6 text-sm font-semibold uppercase tracking-[0.25em] text-yellow-400">
             Pure By Nature. Powered By Science.

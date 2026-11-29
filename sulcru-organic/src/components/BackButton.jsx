@@ -88,7 +88,7 @@ export default function BackButton() {
   }
 
   return (
-    <div className="fixed top-24 left-6 z-40">
+    <div className="fixed top-[9.5rem] left-6 z-40">
       <Link
         to={parent.path}
         className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-zinc-950/90 border border-yellow-500/30 text-white hover:border-yellow-400 hover:text-yellow-400 transition shadow-lg"

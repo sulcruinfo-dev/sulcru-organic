@@ -211,17 +211,9 @@ const message = form.get('message');
 
       {page === 'home' && (
         <main className='overflow-hidden bg-black'>
-         
-<div className="bg-black px-4 py-8 lg:px-8 lg:py-12">
-  <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-6 lg:gap-8 items-center">
-
-  </div>
-</div>
-
+  
           <Hero navigateTo={navigateTo} />
-         
-
-
+        
           <section className='px-6 lg:px-20 py-20 bg-gradient-to-b from-black to-zinc-950 border-t border-yellow-500/10'>
             <div className='text-center mb-12'>
               <p className='text-yellow-400 uppercase tracking-[0.3em] text-sm font-semibold mb-4'>Real Agricultural Results</p>

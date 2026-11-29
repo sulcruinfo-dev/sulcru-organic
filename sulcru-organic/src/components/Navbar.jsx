@@ -5,7 +5,7 @@ export default function Navbar({
   setMobileMenuOpen,
 }) {
   return (
-    <nav className="sticky top-0 z-20 bg-black/75 md:bg-black/95 backdrop-blur-md border-b border-yellow-500/10 px-8 py-5 flex justify-between items-center">
+    <nav className="sticky top-0 z-20 bg-black/75 md:bg-black/95 backdrop-blur-md border-b border-yellow-500/10 px-8 py-5 flex justify-between items-center text-white">
 
       {/* LOGO */}
       <button

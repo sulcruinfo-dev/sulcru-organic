@@ -2,6 +2,7 @@
 import { Routes, Route } from 'react-router-dom';
 import SulcruOrganic from './SulcruOrganic';
 import BackButton from './components/BackButton';
+import SolutionsNavigation from './components/SolutionsNavigation';
 
 import SoilImproverPage from './pages/SoilImproverPage';
 import SolutionsPage from './pages/SolutionsPage';
@@ -21,9 +22,10 @@ import VegetationEstablishmentPage from './pages/VegetationEstablishmentPage';
 
 export default function App() {
   return (
-    <>
-  <BackButton />
-  <Routes>
+  <>
+    <BackButton />
+    <SolutionsNavigation />
+    <Routes>
         <Route path="/" element={<SulcruOrganic />} />
         <Route path="/about" element={<SulcruOrganic />} />
 

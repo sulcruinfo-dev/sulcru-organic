@@ -18,7 +18,7 @@ import SportsFieldsPage from './pages/SportsFieldsPage';
 import EstatesResidentialPage from './pages/EstatesResidentialPage';
 import MiningRehabilitationPage from './pages/MiningRehabilitationPage';
 import SoilRestorationPage from './pages/SoilRestorationPage';
-import VegetationEstablishmentPage from './pages/VegetationEstablishmentPage';
+import VegetationEstablishmentPage from './pages/VegetationEstablishmentPage'; 
 
 export default function App() {
   return (

@@ -1,80 +1,110 @@
+
 export default function Hero({ navigateTo }) {
   return (
-    <section className='relative min-h-[92vh] border-b border-yellow-500/10 bg-[radial-gradient(circle_at_center,rgba(255,215,0,0.18),transparent_30%),linear-gradient(to_right,#000000,#050505,#000000)]'>
-            <div className='absolute inset-0 opacity-20 bg-[url(https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1800&q=80)] bg-cover bg-center'></div>
+    <section className="relative min-h-[92vh] overflow-hidden border-b border-yellow-500/10 bg-black">
 
-            <div className='relative z-10 grid lg:grid-cols-2 gap-10 items-center px-10 lg:px-20 py-16 lg:py-24'>
-              <div className='max-w-2xl'>
-                <p className='text-yellow-400 uppercase tracking-[0.25em] font-semibold mb-6 text-sm'>Pure By Nature. Powered By Science.</p>
+      {/* New Sulcru Organic background */}
+      <div
+        className="absolute inset-0 bg-[url('/sulcru-hero.png')] bg-cover bg-center"
+      />
 
-                <h1 className='text-5xl sm:text-6xl md:text-7xl font-black leading-tight md:leading-[0.95] mb-8 md:mb-8 text-center lg:text-left'>
-                  Premium Organic
-                  <br />
-                  Agricultural Solutions
-                  <br />
-                  <span className='text-yellow-400'>for Better Growth</span>
-                </h1>
+      {/* Dark overlay to keep the text readable */}
+      <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/45 to-black/10" />
 
-                <p className='text-zinc-300 text-lg md:text-xl leading-relaxed max-w-xl mb-8 md:mb-10 text-center lg:text-left'>
-                  High-performance organic agricultural products developed to improve soil health, strengthen plant development, increase crop productivity, and support sustainable farming systems.
-                </p>
+      {/* Hero content */}
+      <div className="relative z-10 flex min-h-[75vh] items-center px-6 py-20 lg:px-20 lg:py-24">
 
-                <div className='flex flex-col sm:flex-row gap-4 sm:gap-5 items-center lg:items-start'>
-                  
+        <div className="max-w-2xl">
 
-                  <button onClick={() => navigateTo('benefits')} className='hidden md:inline-block px-10 py-4 rounded-2xl border border-yellow-500 text-yellow-400 font-bold hover:bg-yellow-400 hover:text-black transition'>LEARN MORE</button>
-                </div>
-              </div>
+          <p className="mb-6 text-sm font-semibold uppercase tracking-[0.25em] text-yellow-400">
+            Pure By Nature. Powered By Science.
+          </p>
 
-              <div className='relative flex justify-center items-center'>
-                <div className='absolute w-[32rem] h-[32rem] rounded-full bg-yellow-400/20 blur-3xl'></div>
+          <h1 className="mb-8 text-center text-5xl font-black leading-tight text-white sm:text-6xl md:text-7xl md:leading-[0.95] lg:text-left">
+            Premium Organic
+            <br />
+            Agricultural Solutions
+            <br />
+            <span className="text-yellow-400">
+              for Better Growth
+            </span>
+          </h1>
 
-                <img
-                  src='https://plain-eeur-prod-public.komododecks.com/202605/04/rOjpVcKC9rFmXFlCuWxE/image.png'
-                  alt='Sulcru Organic Premium Agriculture'
-                  className='relative z-10 w-full max-w-sm sm:max-w-lg lg:max-w-3xl object-contain drop-shadow-[0_0_60px_rgba(255,215,0,0.35)]'
-                />
-              </div>
+          <p className="mb-8 max-w-xl text-center text-lg leading-relaxed text-zinc-200 md:mb-10 md:text-xl lg:text-left">
+            High-performance organic agricultural products developed to
+            improve soil health, strengthen plant development, increase crop
+            productivity, and support sustainable farming systems.
+          </p>
+
+          <div className="flex flex-col items-center gap-4 sm:flex-row sm:gap-5 lg:items-start">
+
+            <button
+              onClick={() => navigateTo('benefits')}
+              className="hidden rounded-2xl border border-yellow-500 px-10 py-4 font-bold text-yellow-400 transition hover:bg-yellow-400 hover:text-black md:inline-block"
+            >
+              LEARN MORE
+            </button>
+
+          </div>
+        </div>
+      </div>
+
+      {/* Benefit cards */}
+      <div className="relative z-10 px-6 pb-14 lg:px-20">
+
+        <div className="grid gap-6 rounded-3xl border border-yellow-500/20 bg-zinc-950/90 p-8 backdrop-blur md:grid-cols-4">
+
+          <div className="flex items-start gap-4">
+            <div className="flex h-14 w-14 items-center justify-center rounded-full border border-yellow-500 text-2xl text-yellow-400">
+              🌿
             </div>
-
-            <div className='relative z-10 px-6 lg:px-20 pb-14'>
-              <div className='grid md:grid-cols-4 gap-6 border border-yellow-500/20 rounded-3xl bg-zinc-950/90 backdrop-blur p-8'>
-                <div className='flex items-start gap-4'>
-                  <div className='w-14 h-14 rounded-full border border-yellow-500 flex items-center justify-center text-yellow-400 text-2xl'>🌿</div>
-                  <div>
-                    <h3 className='font-bold text-lg mb-1'>100% Organic</h3>
-                    <p className='text-zinc-400 text-sm'>Pure, natural & chemical-free agricultural support.</p>
-                  </div>
-                </div>
-
-                <div className='flex items-start gap-4'>
-                  <div className='w-14 h-14 rounded-full border border-yellow-500 flex items-center justify-center text-yellow-400 text-2xl'>🧪</div>
-                  <div>
-                    <h3 className='font-bold text-lg mb-1'>Science Backed</h3>
-                    <p className='text-zinc-400 text-sm'>Formulated for real agricultural field performance.</p>
-                  </div>
-                </div>
-
-                <div className='flex items-start gap-4'>
-                  <div className='w-14 h-14 rounded-full border border-yellow-500 flex items-center justify-center text-yellow-400 text-2xl'>🛡️</div>
-                  <div>
-                    <h3 className='font-bold text-lg mb-1'>Field Tested</h3>
-                    <p className='text-zinc-400 text-sm'>Designed for commercial farms, nurseries, and growers.</p>
-                  </div>
-                </div>
-
-                <div className='flex items-start gap-4'>
-                  <div className='w-14 h-14 rounded-full border border-yellow-500 flex items-center justify-center text-yellow-400 text-2xl'>♻️</div>
-                  <div>
-                    <h3 className='font-bold text-lg mb-1'>Sustainable</h3>
-                    <p className='text-zinc-400 text-sm'>Supports regenerative and environmentally responsible farming.</p>
-                  </div>
-                </div>
-              </div>
+            <div>
+              <h3 className="mb-1 text-lg font-bold text-white">100% Organic</h3>
+              <p className="text-sm text-zinc-400">
+                Pure, natural & chemical-free agricultural support.
+              </p>
             </div>
+          </div>
+
+          <div className="flex items-start gap-4">
+            <div className="flex h-14 w-14 items-center justify-center rounded-full border border-yellow-500 text-2xl text-yellow-400">
+              🧪
+            </div>
+            <div>
+              <h3 className="mb-1 text-lg font-bold text-white">Science Backed</h3>
+              <p className="text-sm text-zinc-400">
+                Formulated for real agricultural field performance.
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-start gap-4">
+            <div className="flex h-14 w-14 items-center justify-center rounded-full border border-yellow-500 text-2xl text-yellow-400">
+              🛡️
+            </div>
+            <div>
+              <h3 className="mb-1 text-lg font-bold text-white">Field Tested</h3>
+              <p className="text-sm text-zinc-400">
+                Designed for commercial farms, nurseries, and growers.
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-start gap-4">
+            <div className="flex h-14 w-14 items-center justify-center rounded-full border border-yellow-500 text-2xl text-yellow-400">
+              ♻️
+            </div>
+            <div>
+              <h3 className="mb-1 text-lg font-bold text-white">Sustainable</h3>
+              <p className="text-sm text-zinc-400">
+                Supports regenerative and environmentally responsible farming.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
     </section>
   );
 }
-
-
-

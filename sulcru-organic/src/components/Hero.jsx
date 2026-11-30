@@ -3,13 +3,23 @@ export default function Hero({ navigateTo }) {
   return (
     <section className="relative min-h-[92vh] overflow-hidden border-b border-yellow-500/10 bg-black">
 
-      {/* New Sulcru Organic background */}
+      {/* Responsive Sulcru Organic backgrounds */}
       <div
-        className="absolute inset-0 bg-[url('/sulcru-hero.png')] bg-cover bg-center"
+        className="
+          absolute inset-0
+          bg-[url('/sulcru-hero-mobile.png')]
+          bg-cover bg-center
+          md:bg-[url('/sulcru-hero.png')]
+          md:bg-center
+        "
       />
 
-      {/* Dark overlay to keep the text readable */}
-      <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/45 to-black/10" />
+      {/* Responsive dark overlay */}
+      <div className="
+        absolute inset-0
+        bg-gradient-to-b from-black/70 via-black/40 to-black/75
+        md:bg-gradient-to-r md:from-black/80 md:via-black/45 md:to-black/10
+      " />
 
       {/* Hero content */}
       <div className="relative z-10 flex min-h-[75vh] items-center px-6 py-20 lg:px-20 lg:py-24">
